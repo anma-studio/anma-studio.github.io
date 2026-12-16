@@ -389,7 +389,7 @@ nav ul {
 }
 .apropos {
   text-align: center;
-  height: 400px;
+  height: auto;
 }
 
 .apropos .rangee {
@@ -413,6 +413,7 @@ nav ul {
   flex-direction: column-reverse;
  }
  .titre-competences{
+  width: 100%;
   border-bottom: 3px solid #ffeaab;
   
  }
@@ -421,18 +422,20 @@ nav ul {
  }
 .block-texte-competences {
   height: auto;
-  width: 350px;
+  width: 100%;
   line-height: 1.2;
 }
 .competences-conteneur{
   height: auto;
   display: flex;
   align-items: center;
+  justify-content: center;
   background-color: #141413;
   padding-bottom: 24px;
 }
 .block-texte-competences img {
   width: 100%;
+
 }
 .block-texte-competences ul {
   margin-left: 0px;
@@ -440,6 +443,7 @@ nav ul {
   display: flex;
   justify-content: space-between;
   margin: 5px;
+  gap: 5px;
 }
 .desktop-niveau {
   display: none;
