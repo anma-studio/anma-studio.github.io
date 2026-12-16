@@ -1,0 +1,544 @@
+* {
+      box-sizing: border-box;
+    }
+html {
+  scroll-behavior: smooth;
+ }
+body {
+  margin: 0;
+  background-color: #ffeaab;
+  color: #141413;
+  font-family: "abadi-condensed", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.conteneur {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.conteneur-contact {
+   max-width: 980px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.rangee {
+  display: flex;
+  gap: 20px;
+}
+
+.col-4  { width: 300px; }
+.col-6  { width: 460px; }
+.col-8  { width: 620px; }
+.col-12 { width: 100%; }
+
+h1 {
+ font-size: 54px;
+ font-family: "franklin-gothic-std",Arial, sans-serif;
+ line-height: 1.2;
+ font-weight: 800;
+ margin: 0 0 0;
+ padding-top: 8px;
+ margin-bottom: -8px;
+}
+
+h2 {
+  font-size: 52px;
+  margin: 0 0 0px;
+  
+}
+
+h3{
+  font-size: 50px;
+  margin: 0 0 0px;
+  padding-top: 24px;
+  padding-bottom: 8px;
+}
+
+h4{
+  font-size: 36px;
+  margin: 24px 0 8px;
+}
+
+p{
+margin: 0 0 16px;
+max-width: 760px;
+}
+
+ul {
+  padding-left: 24px;
+  margin: 0 0 24px;
+}
+h3 em {
+  color: #35625f;
+  font-style: normal;
+  font-style: none;
+  font-size: 45px;
+}
+
+.metier {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.je-suis {
+  font-family: "franklin-gothic-std", Arial, sans-serif ;
+  font-weight: 500;
+  text-align: justify;
+  font-size: 18px;
+}
+
+.titre-projet, .titre-competences{
+  height: 100px;
+  background-color: #141413;
+  color: #ffeaab;
+  display: flex;
+  align-items: center;
+}
+h2 {
+  padding-left: 10px;
+}
+.entete {
+  background-color: #35625f;
+  height: 180px;
+  color: #ffeaab;
+}
+header .conteneur {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  height: 180px;
+  padding-top:40px ;
+}
+
+.apropos {
+  height: 310px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  background-color: #ffeaab;
+}
+
+
+nav ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 30px;
+  font-size: 24px;
+}
+
+.projets-conteneur {
+  height: 2115px;
+  background-color: #ffeaab;
+}
+
+.projet {
+  margin-bottom: 10px;
+}
+
+.projet-texte {
+  max-width: 760px;
+}
+
+.projet-texte p{
+  font-family: "franklin-gothic-std", Arial, sans-serif ;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+
+.block-texte-projet {
+  background-color: #141413;
+  color: #ffeaab;
+  height: 424px;
+  padding: 20px;
+  line-height: 1.2;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  align-items: space-between;
+ gap: 16px;
+}
+
+.pied-page {
+  background-color: #35625f;
+  color: #ffeaab;
+  height: 150px;
+}
+.pied-page .conteneur {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  height: 100%;
+  padding-top: 35px;
+}
+.pied-page span {
+  display: none;
+}
+.signature {
+  font-size: 24px;
+  
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+}
+
+.outils {
+  width: 280px;
+}
+
+a {
+  color: #ffeaab;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+.entete a, .pied-page a {
+  color:#ffeaab;
+}
+
+.block-texte-competences {
+  background-color: #141413;
+  color: #ffeaab;
+  height: 163px;
+  line-height: 1.2;
+}
+
+.competences-conteneur{
+  height: 270px;
+  display: flex;
+  align-items: center;
+}
+
+.block-texte-competences h3 {
+  font-size: 36px;
+  padding-left: 15px;
+}
+
+.block-texte-competences ul {
+  font-family: "franklin-gothic-std", Arial, sans-serif;
+  font-weight: 500;
+  text-align: left;
+  font-size: 18px;
+  list-style: none;
+  padding: 0;
+  margin-left: 15px;
+}
+.block-texte-competences img{
+  display: block;
+  margin-left: auto;
+    margin-right: auto;
+}
+.langues ul {
+  font-weight: 600;
+  display:flex;
+  gap:75px;
+  justify-content: center;
+}
+.langues img{
+  margin: -20px auto 0;
+}
+.smartphone-niveau {
+  display:none;
+}
+
+.contact-conteneur{
+  height: 250px;
+  background-color: #141413;
+  color: #ffeaab;
+}
+
+.contact-conteneur .col-4 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 250px ;
+}
+.reseau {
+  font-size: 36px;
+  font-family:"franklin-gothic-std", Arial, sans-serif  ;
+  font-weight: 800;
+}
+.contacts {
+  display: flex;
+    align-items: baseline;
+    gap: 25px;
+}
+.contacts-centre {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+}
+.adresse {
+ font-family:"franklin-gothic-std", Arial, sans-serif ;
+ font-weight: 500;
+}
+.adresse span {
+  display: none;
+}
+.adresse em {
+  font-style: normal;
+}
+/* responsive smartphone */
+
+@media (max-width: 600px) {
+
+  .rangee {
+    flex-direction: column;
+  }
+
+  .col-4, .col-6, .col-8 {
+    width: 100%;
+  }
+
+img {
+  display: block;
+    margin: 0 auto;
+}
+h2 {
+  font-size: 28px;
+}
+h1 {
+  font-size: 36px;
+  padding-top: 8px;
+ margin-bottom: -8px;
+}
+h3 em {
+  font-size: 16px;
+  
+}
+h3 span {
+  display: none;
+}
+h3 {
+  font-size:40px;
+  padding-top: 12px;
+  padding-bottom: 4px;
+}
+.projet h3 {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+    padding-top:18px;
+  }
+  h4 {
+    font-size: 24px;
+  }
+  .competences-conteneur h3 {
+    font-size: 30px;
+    padding-left: 0px;
+  }
+.je-suis {
+  font-size: 16px;
+  text-align: justify;
+}
+.metier {
+  font-size: 24px;
+}
+.titre-projet, .titre-competences{
+  height: 44px;
+}
+.smartphone-niveau p {
+  font-size: 18px;
+}
+.competences-conteneur h3 {
+  margin-left: 10px;
+  font-size: 24px;
+}
+.adresse {
+  font-size: 16px;
+}
+
+.entete {
+  background-color: #35625f;
+  color: #ffeaab;
+  height:100px;
+}
+header .conteneur {
+    height: 100px;
+    padding-top: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+
+nav ul {
+  display: none;
+}
+.logo {
+  height: 50px;
+  width:116px;
+}
+.apropos img {
+  height: 114px;
+  width: 94px;
+}
+.apropos {
+  text-align: center;
+  height: 400px;
+}
+
+.apropos .rangee {
+ gap: 0px;
+}
+.projets-conteneur img {
+  width: 100%;
+}
+.block-texte-projet {
+  background-color: #ffeaab;
+  color: #141413;
+  height: auto;
+  padding: 0px;
+  margin-top: -30px;
+  line-height: 1.1;
+}
+.projets-conteneur {
+  height: auto;
+}
+ .projet-kendrick .rangee {
+  flex-direction: column-reverse;
+ }
+ .titre-competences{
+  border-bottom: 3px solid #ffeaab;
+  
+ }
+ .competences-conteneur {
+  height: auto;
+ }
+.block-texte-competences {
+  height: auto;
+  width: 350px;
+  line-height: 1.2;
+}
+.competences-conteneur{
+  height: auto;
+  display: flex;
+  align-items: center;
+  background-color: #141413;
+  padding-bottom: 24px;
+}
+.block-texte-competences img {
+  width: 100%;
+}
+.block-texte-competences ul {
+  margin-left: 0px;
+  font-size: 16px;
+  display: flex;
+  justify-content: space-between;
+  margin: 5px;
+}
+.desktop-niveau {
+  display: none;
+}
+.smartphone-niveau {
+  display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+
+  .contact-conteneur {
+    height: auto;
+    background-color: #35625f;
+    max-width: 100%;
+    padding:0 20px;
+    border-bottom: 3px solid #ffeaab;
+    padding-bottom: 15px;
+    
+  }
+  .contact-conteneur .col-4 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: auto;
+  padding-top: 8px;
+}
+.reseau {
+  display: none;
+}
+
+.pied-page {
+  height: auto;
+}
+ .conteneur-contact {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0;
+ }
+ .bouton-contact {
+  display: block;
+  padding: 12px 25px;
+  background: #141413;
+  text-decoration: none;
+  color: #ffeaab;
+}
+
+.bouton-contact:hover {
+  background-color: #35625f;
+  color: #ffeaab;
+  border: 2px solid #ffeaab;
+}
+.adresse em {
+  display: none;
+}
+.adresse span {
+  display: block;
+}
+.contact-centre {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .contacts {
+    width: 100%;
+    text-align: center;
+  }
+  .contacts .adresse {
+    width: 100%;
+    margin: 0;
+    margin-bottom: 10px;
+  }
+  .pied-page {
+  background-color: #35625f;
+  color: #ffeaab;
+  height: 50px;
+}
+.pied-page .conteneur {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  height: 100%;
+  padding-top: 15px;
+}
+.signature {
+  font-size: 18px;
+}
+.pied-page .logo {
+  display:none;
+}
+.pied-page span {
+  display: flex;
+}
+.pied-page .signature {
+  display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+ }
